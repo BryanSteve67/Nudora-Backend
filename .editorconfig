@@ -1,0 +1,5 @@
+# Codificación común para todos los editores (IntelliJ IDEA respeta este archivo).
+root = true
+
+[*]
+charset = utf-8
